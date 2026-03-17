@@ -357,6 +357,27 @@ jupyter notebook 03_prediction_hashtags/hashtag_recommender.ipynb
 
 ---
 
+## 📊 Résultats clés
+
+| Fonctionnalité | Statut |
+|---|---|
+| Scraping des publications et commentaires Instagram | ✅ Réalisé |
+| Exploration et nettoyage des données (EDA) | ✅ Réalisé |
+| Fusion des deux sources de données | ✅ Réalisé |
+| Calcul des métriques manquantes (Saves, From_Explore, From_Hashtags) | ✅ Réalisé |
+| Benchmark ML + Deep Learning (HashtagNet) | ✅ Réalisé |
+| Recommandation automatique de hashtags | ✅ Réalisé |
+| Analyse de sentiment des commentaires | 🔄 En cours |
+| Réponse automatique aux commentaires | 🔄 En cours |
+| Application web complète (hashtags + commentaires + réponses) | 🔄 En cours |
+| Dashboard — % commentaires positifs / négatifs | 🔄 En cours |
+| Dashboard — performance des hashtags et engagement | 🔄 En cours |
+| Déploiement de l'application | 🔮 Perspective future |
+
+---
+
+> **🚀 Ce projet ne se limite pas à un simple modèle de recommandation de hashtags.** Il constitue un **système intelligent de bout en bout pour la gestion de la présence Instagram d'Esprit Ingénieur** — depuis la collecte automatique des données jusqu'à une application web complète. Le pipeline couvre la recommandation de hashtags optimisés par Deep Learning, l'analyse de sentiment des commentaires pour mesurer la réception réelle du contenu par le public, la génération de réponses automatiques aux commentaires, et un tableau de bord analytique qui donne en temps réel le pouls de la communauté. **L'objectif final : donner à l'équipe communication d'Esprit un outil clé en main pour prendre des décisions basées sur les données, pas sur l'intuition.**
+
 ## 👩‍💻 Auteure
 
 **Sarra Lahbib** — Étudiante Data Science & Deep Learning @ Esprit Ingenieur
